@@ -1,0 +1,35 @@
+# Everything that changes from one company to the next lives here,
+# apart from the ready-made reports in server.py.
+
+[company]
+name = "UK online gift shop"
+about = "Sales records from a real UK online gift retailer, December 2010 to December 2011. Money is in pounds."
+
+[database]
+path = "data/shop.db"
+
+[limits]
+max_rows = 200          # a query never returns more rows than this
+timeout_seconds = 10    # slow queries are stopped
+
+[privacy]
+# Columns Claude can never read, written as "table.column".
+# Example: ["customers.email", "customers.phone"]
+hidden_columns = []
+
+[rules]
+# What the business means by its own words. Claude reads these before it writes a query.
+notes = [
+  "Invoice numbers starting with C are cancellations. Their quantities are negative. A cancellation counts on the day it was entered, not the day of the original order.",
+  "Invoice numbers starting with A are accounting adjustments, not orders.",
+  "These stock codes are charges, not products: POST and DOT (postage), C2 (carriage), M (manual entry), D (discount), S (samples), B (bad debt), BANK CHARGES, AMAZONFEE, CRUK (charity commission).",
+  "A sales line is a product line with a positive quantity and a positive price on an invoice that is not a cancellation or an adjustment.",
+  "Gross sales = quantity x unit_price over sales lines. Cancelled value = the value of product lines on cancellation invoices, as a positive number. Net sales = gross sales minus cancelled value.",
+  "When someone says 'sales' without saying which, they mean net sales. 'Units sold' means units on sales lines, before cancellations.",
+  "An order is an invoice with at least one sales line. Average order value = gross sales divided by orders.",
+  "Some stock codes were typed in both upper and lower case. They are the same product, so group by UPPER(stock_code).",
+  "Lines with a negative quantity on an invoice that is not a cancellation are stock write-offs (damaged, lost, miscounted). They carry no money.",
+  "Many invoices have no customer number. Leave them out of customer counts and rankings, but keep them in sales totals.",
+  "For sales by country, use invoices.country. A few customers have ordered from two countries.",
+  "The records stop partway through December 9, 2011, so December 2011 is not a full month.",
+]

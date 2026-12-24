@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: pipx install uv
+      - run: uv sync --locked
+      - run: uv run build_db.py # downloads 45 MB
+      - run: uv run pytest -q
+      - run: uv run snippets/read_only_sqlite.py
+      - run: uv run snippets/one_flexible_tool.py

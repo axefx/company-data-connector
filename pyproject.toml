@@ -1,0 +1,15 @@
+[project]
+name = "company-data-connector"
+version = "0.2.0"
+description = "Lets Claude answer questions from a company database, read-only"
+requires-python = ">=3.11"
+dependencies = ["mcp==2.4.0"]
+
+[dependency-groups]
+dev = ["pytest>=8", "pandas>=2.2"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

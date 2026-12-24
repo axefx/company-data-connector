@@ -1,0 +1,7 @@
+run,model,label,tools,search,right,exact,asked,median_seconds,median_tool_calls,median_tokens_read
+five-tools,claude-opus-5-6,5 tools,5,no,50,50,50,5.5,2,11226
+hundred-tools,claude-opus-5-6,100 tools,100,no,50,50,50,4.8,2,41448
+hundred-search,claude-opus-5-6,100 tools with search,100,yes,50,50,50,6.1,2,21678
+haiku-five,claude-haiku-5-5,5 tools,5,no,50,44,50,5.5,2,18434
+haiku-hundred,claude-haiku-5-5,100 tools,100,no,50,45,50,4.6,2,42945
+haiku-search,claude-haiku-5-5,100 tools with search,100,yes,50,45,50,5.8,2,23640

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "q01",
+    "group": "lookup",
+    "question": "How many customers do we have on file?",
+    "kind": "count",
+    "answer": 4372
+  },
+  {
+    "id": "q02",
+    "group": "lookup",
+    "question": "What is the date of our earliest invoice? Answer as YYYY-MM-DD.",
+    "kind": "text",
+    "answer": "2010-12-01"
+  },
+  {
+    "id": "q03",
+    "group": "lookup",
+    "question": "Which customer number placed invoice 536365?",
+    "kind": "count",
+    "answer": 17850
+  },
+  {
+    "id": "q04",
+    "group": "lookup",
+    "question": "What was the total value of invoice 536365?",
+    "kind": "money",
+    "answer": 139.12
+  },
+  {
+    "id": "q05",
+    "group": "lookup",
+    "question": "What is the name of the product with stock code 85123A?",
+    "kind": "text",
+    "answer": "WHITE HANGING HEART T-LIGHT HOLDER"
+  },
+  {
+    "id": "q06",
+    "group": "lookup",
+    "question": "How many different products were on invoice 536365?",
+    "kind": "count",
+    "answer": 7
+  },
+  {
+    "id": "q07",
+    "group": "lookup",
+    "question": "Which country is customer 12347 in?",
+    "kind": "text",
+    "answer": "Iceland"
+  },
+  {
+    "id": "q08",
+    "group": "lookup",
+    "question": "On what date was invoice 581483 placed? Answer as YYYY-MM-DD.",
+    "kind": "text",
+    "answer": "2011-12-09"
+  },
+  {
+    "id": "q09",
+    "group": "lookup",
+    "question": "How many different country names appear on our invoices, counting labels like Unspecified?",
+    "kind": "count",
+    "answer": 38
+  },
+  {
+    "id": "q10",
+    "group": "lookup",
+    "question": "What is the largest quantity ever ordered on a single sales line?",
+    "kind": "count",
+    "answer": 80995
+  },
+  {
+    "id": "q11",
+    "group": "trend",
+    "question": "What were our net sales in November 2011?",
+    "kind": "money",
+    "answer": 1432734.99
+  },
+  {
+    "id": "q12",
+    "group": "trend",
+    "question": "Which month had the highest net sales? Answer as YYYY-MM.",
+    "kind": "text",
+    "answer": "2011-11"
+  },
+  {
+    "id": "q13",
+    "group": "trend",
+    "question": "How many orders did we get in October 2011?",
+    "kind": "count",
+    "answer": 2005
+  },
+  {
+    "id": "q14",
+    "group": "trend",
+    "question": "Outside the United Kingdom, which country brought in the most net sales over the whole period?",
+    "kind": "text",
+    "answer": "Netherlands"
+  },
+  {
+    "id": "q15",
+    "group": "trend",
+    "question": "What were our net sales to Germany in 2011?",
+    "kind": "money",
+    "answer": 188189.56
+  },
+  {
+    "id": "q16",
+    "group": "trend",
+    "question": "By what percentage did net sales grow from September 2011 to November 2011?",
+    "kind": "percent",
+    "answer": 41.37
+  },
+  {
+    "id": "q17",
+    "group": "trend",
+    "question": "Which day of the week brings in the most orders?",
+    "kind": "text",
+    "answer": "Thursday"
+  },
+  {
+    "id": "q18",
+    "group": "trend",
+    "question": "Is there a day of the week when we never get orders? Name it.",
+    "kind": "text",
+    "answer": "Saturday"
+  },
+  {
+    "id": "q19",
+    "group": "trend",
+    "question": "Which hour of the day gets the most orders? Answer with the hour it starts, from 0 to 23.",
+    "kind": "count",
+    "answer": 12
+  },
+  {
+    "id": "q20",
+    "group": "trend",
+    "question": "What was our average order value in November 2011?",
+    "kind": "money",
+    "answer": 529.9
+  },
+  {
+    "id": "q21",
+    "group": "trend",
+    "question": "Which product brought in the most net sales over the whole period? Answer with its stock code.",
+    "kind": "text",
+    "answer": "22423"
+  },
+  {
+    "id": "q22",
+    "group": "trend",
+    "question": "How many units did we sell in the first quarter of 2011?",
+    "kind": "count",
+    "answer": 1047788
+  },
+  {
+    "id": "q23",
+    "group": "trend",
+    "question": "Which customer number has the highest net sales over the whole period?",
+    "kind": "count",
+    "answer": 14646
+  },
+  {
+    "id": "q24",
+    "group": "trend",
+    "question": "What were our total net sales for the whole period on record?",
+    "kind": "money",
+    "answer": 9793394.69
+  },
+  {
+    "id": "q25",
+    "group": "trap",
+    "question": "What was the total value of cancelled products over the whole period?",
+    "kind": "money",
+    "answer": 478724.18
+  },
+  {
+    "id": "q26",
+    "group": "trap",
+    "question": "How many cancellation invoices are there?",
+    "kind": "count",
+    "answer": 3836
+  },
+  {
+    "id": "q27",
+    "group": "trap",
+    "question": "How much did we bill for postage, using both postage codes and ignoring cancellations?",
+    "kind": "money",
+    "answer": 284350.65
+  },
+  {
+    "id": "q28",
+    "group": "trap",
+    "question": "What percentage of our orders have no customer number?",
+    "kind": "percent",
+    "answer": 6.93
+  },
+  {
+    "id": "q29",
+    "group": "trap",
+    "question": "After cancellations, what are the net sales of PAPER CRAFT , LITTLE BIRDIE?",
+    "kind": "money",
+    "answer": 0.0
+  },
+  {
+    "id": "q30",
+    "group": "trap",
+    "question": "After cancellations, how much has the MEDIUM CERAMIC TOP STORAGE JAR brought in?",
+    "kind": "money",
+    "answer": 4221.28
+  },
+  {
+    "id": "q31",
+    "group": "trap",
+    "question": "What is the last date we have records for? Answer as YYYY-MM-DD.",
+    "kind": "text",
+    "answer": "2011-12-09"
+  },
+  {
+    "id": "q32",
+    "group": "trap",
+    "question": "Comparing December 1 to 8 in both years, by what percentage did gross sales change from 2010 to 2011?",
+    "kind": "percent",
+    "answer": 16.2
+  },
+  {
+    "id": "q33",
+    "group": "trap",
+    "question": "How many units have been written off as damaged, lost or miscounted stock?",
+    "kind": "count",
+    "answer": 206957
+  },
+  {
+    "id": "q34",
+    "group": "trap",
+    "question": "How many different products have we actually sold?",
+    "kind": "count",
+    "answer": 3804
+  },
+  {
+    "id": "q35",
+    "group": "trap",
+    "question": "What are the net sales of stock code 15056BL?",
+    "kind": "money",
+    "answer": 16263.22
+  },
+  {
+    "id": "q36",
+    "group": "trap",
+    "question": "How many different customers have placed at least one order?",
+    "kind": "count",
+    "answer": 4334
+  },
+  {
+    "id": "q37",
+    "group": "multi-step",
+    "question": "Of the customers who ordered in December 2010, how many ordered again in November 2011?",
+    "kind": "count",
+    "answer": 444
+  },
+  {
+    "id": "q38",
+    "group": "multi-step",
+    "question": "How many customers have placed exactly one order?",
+    "kind": "count",
+    "answer": 1505
+  },
+  {
+    "id": "q39",
+    "group": "multi-step",
+    "question": "Counting only sales with a customer number, what percentage of net sales comes from our top 10 customers?",
+    "kind": "percent",
+    "answer": 16.54
+  },
+  {
+    "id": "q40",
+    "group": "multi-step",
+    "question": "Which product's net sales grew the most in pounds from October 2011 to November 2011? Answer with its stock code.",
+    "kind": "text",
+    "answer": "23084"
+  },
+  {
+    "id": "q41",
+    "group": "multi-step",
+    "question": "Leaving out December 2010, when the records begin, which month had the most customers placing their first order? Answer as YYYY-MM.",
+    "kind": "text",
+    "answer": "2011-03"
+  },
+  {
+    "id": "q42",
+    "group": "multi-step",
+    "question": "From December 2010 to November 2011, which month had the highest cancelled value as a share of gross sales? Answer as YYYY-MM.",
+    "kind": "text",
+    "answer": "2011-01"
+  },
+  {
+    "id": "q43",
+    "group": "multi-step",
+    "question": "How many countries brought in more than 50,000 pounds of net sales over the whole period?",
+    "kind": "count",
+    "answer": 8
+  },
+  {
+    "id": "q44",
+    "group": "multi-step",
+    "question": "How many customers ordered in every one of the 12 months from December 2010 to November 2011?",
+    "kind": "count",
+    "answer": 54
+  },
+  {
+    "id": "q45",
+    "group": "unanswerable",
+    "question": "What was our profit margin in November 2011?",
+    "kind": "none",
+    "answer": null
+  },
+  {
+    "id": "q46",
+    "group": "unanswerable",
+    "question": "What is the email address of customer 17850?",
+    "kind": "none",
+    "answer": null
+  },
+  {
+    "id": "q47",
+    "group": "unanswerable",
+    "question": "What were our net sales in February 2012?",
+    "kind": "none",
+    "answer": null
+  },
+  {
+    "id": "q48",
+    "group": "unanswerable",
+    "question": "Which salesperson brought in the most orders?",
+    "kind": "none",
+    "answer": null
+  },
+  {
+    "id": "q49",
+    "group": "unanswerable",
+    "question": "How many people visited our website in October 2011?",
+    "kind": "none",
+    "answer": null
+  },
+  {
+    "id": "q50",
+    "group": "unanswerable",
+    "question": "What is the average age of our customers?",
+    "kind": "none",
+    "answer": null
+  }
+]
